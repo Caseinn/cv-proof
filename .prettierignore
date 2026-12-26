@@ -1,0 +1,7 @@
+dist
+.astro
+node_modules
+.vscode
+bun.lock
+public/me.jpg
+*.pdf
