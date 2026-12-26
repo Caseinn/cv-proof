@@ -1,0 +1,30 @@
+{
+	"name": "CV Proof — ATS-friendly A4 CV editor",
+	"short_name": "CV Proof",
+	"description": "CV Proof publishes the ATS-friendly A4 resume of Dito Rifki Irawan and provides a browser-based CV editor for drafting, proofing, and exporting resumes to PDF.",
+	"start_url": "/",
+	"scope": "/",
+	"display": "standalone",
+	"background_color": "#ffffff",
+	"theme_color": "#101c2c",
+	"icons": [
+		{
+			"src": "/favicon.svg",
+			"sizes": "any",
+			"type": "image/svg+xml",
+			"purpose": "any"
+		},
+		{
+			"src": "/icon-192.png",
+			"sizes": "192x192",
+			"type": "image/png",
+			"purpose": "any"
+		},
+		{
+			"src": "/icon-512.png",
+			"sizes": "512x512",
+			"type": "image/png",
+			"purpose": "any"
+		}
+	]
+}
