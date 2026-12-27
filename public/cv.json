@@ -1,0 +1,251 @@
+{
+	"version": 1,
+	"data": {
+		"header": {
+			"name": "Dito Rifki Irawan",
+			"email": "ditorifki.irawan@gmail.com",
+			"linkedin": "linkedin.com/in/ditorifki",
+			"website": "caseinn.web.id",
+			"summary": "Informatics Engineering graduate, GPA 3.49. Worked on machine learning research, web development, and data reporting during an internship and as a teaching assistant at ITERA. Works well across teams and picks up new tools quickly.",
+			"photo": "/me.jpg"
+		},
+		"entries": {
+			"education": [
+				{
+					"id": "edu-itera",
+					"organization": "Institut Teknologi Sumatera",
+					"location": "Lampung, Indonesia",
+					"startDate": "2022-08",
+					"endDate": "2026-07",
+					"isPresent": false,
+					"period": "Aug 2022 – Jul 2026",
+					"role": "Bachelor of Informatics Engineering",
+					"gpa": "3.49/4.00",
+					"intro": "",
+					"bullets": [
+						"Bachelor’s Thesis: [English Premier League Match Outcome Prediction Based on Performance Statistics and Elo Rating Using TabPFN-2.5](https://repository.itera.ac.id/depan/submission/SB2606190077)."
+					],
+					"url": ""
+				}
+			],
+			"experience": [
+				{
+					"id": "exp-bsi",
+					"organization": "Bank Syariah Indonesia",
+					"location": "Jakarta, Indonesia",
+					"startDate": "2026-08",
+					"endDate": "",
+					"isPresent": true,
+					"period": "Aug 2026 – Present",
+					"role": "Junior IT Intern",
+					"gpa": "",
+					"intro": "IT Security Business Partner (ITSBP) Team, Security Advisory Department, CISO Group.",
+					"bullets": [
+						"Learned how BSI runs security consulting for new and existing applications against its Information Security PTO requirements, including work on production issues.",
+						"Studied the Proof of Concept (POC) process for security solutions, from planning and vendor coordination to technical testing and evaluation.",
+						"Observed IT coordination across internal CSO teams, business and non-business groups, and external principals and partners.",
+						"Built a LangChain-based assistant, with a Next.js interface and FastAPI backend, so staff can look up IT security knowledge and check application requirements without going through ITSBP each time.",
+						"Built an ITSBP operational dashboard with Next.js, Drizzle, and PostgreSQL to centralize team data and speed up reporting and daily coordination."
+					],
+					"url": ""
+				},
+				{
+					"id": "exp-pln",
+					"organization": "PT. PLN (Persero) UPT Tanjung Karang",
+					"location": "Lampung, Indonesia",
+					"startDate": "2025-06",
+					"endDate": "2025-07",
+					"isPresent": false,
+					"period": "Jun 2025 – Jul 2025",
+					"role": "Full Stack Developer Intern",
+					"gpa": "",
+					"intro": "",
+					"bullets": [
+						"Replaced manual clipping and editing of TV broadcasts with a Python and PyTesseract OCR tool that scans 24-hour broadcasts for PLN running-text ads and cuts the matching segments. Archiving that took 3 to 5 days now finishes the same day, about 80% faster.",
+						"Built a financial dashboard with Next.js, Prisma, and Supabase that turns internal financial data into interactive charts for internal monitoring."
+					],
+					"url": ""
+				},
+				{
+					"id": "exp-itera",
+					"organization": "Institut Teknologi Sumatera",
+					"location": "Lampung, Indonesia",
+					"startDate": "2024-08",
+					"endDate": "2026-06",
+					"isPresent": false,
+					"period": "Aug 2024 – Jun 2026",
+					"role": "Teaching Assistant",
+					"gpa": "",
+					"intro": "Teaching assistant team for the Informatics Engineering program at Institut Teknologi Sumatera.",
+					"bullets": [
+						"Guided undergraduate lab sessions and graded assignments across six computer science courses.",
+						"Courses: Pengantar Komputer dan Software 1, Algoritma Pemrograman, Algoritma dan Struktur Data, Inteligensi Buatan, Pemrograman Berorientasi Objek, Sistem Operasi."
+					],
+					"url": ""
+				}
+			],
+			"organizations": [
+				{
+					"id": "org-himatif",
+					"organization": "Himpunan Mahasiswa Informatika ITERA",
+					"location": "",
+					"startDate": "2024-05",
+					"endDate": "2026-06",
+					"isPresent": false,
+					"period": "May 2024 – Jun 2026",
+					"role": "Creative Design Staff",
+					"gpa": "",
+					"intro": "",
+					"bullets": [
+						"Mentored junior staff and ran knowledge-sharing sessions so the creative team’s output stayed consistent across projects.",
+						"Coordinated project workflows and task assignments for departmental initiatives."
+					],
+					"url": ""
+				},
+				{
+					"id": "org-pemira",
+					"organization": "PEMIRA KM ITERA 2024",
+					"location": "",
+					"startDate": "2024-10",
+					"endDate": "2024-11",
+					"isPresent": false,
+					"period": "Oct 2024 – Nov 2024",
+					"role": "Data Center Staff",
+					"gpa": "",
+					"intro": "",
+					"bullets": [
+						"Managed election data in Google Drive, Sheets, and Docs with cross-functional teams so records stayed accurate and accessible during voting."
+					],
+					"url": ""
+				},
+				{
+					"id": "org-pplk",
+					"organization": "PPLK ITERA 2024",
+					"location": "",
+					"startDate": "2024-06",
+					"endDate": "2024-08",
+					"isPresent": false,
+					"period": "Jun 2024 – Aug 2024",
+					"role": "Backend Staff",
+					"gpa": "",
+					"intro": "",
+					"bullets": [
+						"Built the “Relasi dan Jaringan” feature end to end in Laravel, including backend logic, RESTful APIs, and database integration, for the student orientation program."
+					],
+					"url": ""
+				}
+			],
+			"certifications": [
+				{
+					"id": "cert-aws-ai",
+					"organization": "AWS Certified AI Practitioner",
+					"role": "Amazon Web Services",
+					"gpa": "",
+					"startDate": "2026-12",
+					"endDate": "2029-12",
+					"isPresent": false,
+					"period": "Dec 2026 – Dec 2029",
+					"url": "https://www.credly.com/badges/9e2263d5-a6b8-42e0-89f5-0982f332cb12/public_url",
+					"location": "",
+					"intro": "",
+					"bullets": []
+				},
+				{
+					"id": "cert-aws-restart",
+					"organization": "AWS re/Start",
+					"role": "Amazon Web Services",
+					"gpa": "",
+					"startDate": "2026-11",
+					"endDate": "2026-12",
+					"isPresent": false,
+					"period": "Nov 2026 – Dec 2026",
+					"url": "",
+					"location": "",
+					"intro": "",
+					"bullets": []
+				},
+				{
+					"id": "cert-ai-prod",
+					"organization": "AI Praktis untuk Produktivitas",
+					"role": "Dicoding Indonesia",
+					"gpa": "",
+					"startDate": "2026-03",
+					"endDate": "",
+					"isPresent": false,
+					"period": "Mar 2026",
+					"url": "https://www.dicoding.com/certificates/0LZ0YQOK0X65",
+					"location": "",
+					"intro": "",
+					"bullets": []
+				},
+				{
+					"id": "cert-dl",
+					"organization": "Membangun Proyek Deep Learning Tingkat Mahir",
+					"role": "Dicoding Indonesia",
+					"gpa": "",
+					"startDate": "2026-03",
+					"endDate": "",
+					"isPresent": false,
+					"period": "Mar 2026",
+					"url": "https://www.dicoding.com/certificates/2VX3062WJXYQ",
+					"location": "",
+					"intro": "",
+					"bullets": []
+				},
+				{
+					"id": "cert-ai-basics",
+					"organization": "Belajar Dasar AI",
+					"role": "Dicoding Indonesia",
+					"gpa": "",
+					"startDate": "2026-03",
+					"endDate": "",
+					"isPresent": false,
+					"period": "Mar 2026",
+					"url": "https://www.dicoding.com/certificates/2VX3062NJXYQ",
+					"location": "",
+					"intro": "",
+					"bullets": []
+				}
+			]
+		},
+		"skills": [
+			{
+				"id": "skill-hard",
+				"label": "Hard Skills",
+				"value": "Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Data Science, Data Analytics, Web Development"
+			},
+			{
+				"id": "skill-soft",
+				"label": "Soft Skills",
+				"value": "Problem Solving, Communication, Teamwork"
+			},
+			{
+				"id": "skill-lang",
+				"label": "Languages",
+				"value": "Bahasa Indonesia (Native), English (Beginner)"
+			}
+		],
+		"customSkills": {},
+		"sectionTitles": {
+			"education": "Education",
+			"experience": "Work Experience",
+			"organizations": "Organizational and Event Experience",
+			"certifications": "Certifications and Training",
+			"skills": "Skills"
+		}
+	},
+	"config": {
+		"fontKey": "heros",
+		"fontSize": 10,
+		"lineHeight": 1.2,
+		"linkColor": "#0055A0",
+		"marginX": 0.75,
+		"marginY": 0.7,
+		"showPhoto": false,
+		"uppercaseHeadings": true,
+		"justifyText": true,
+		"customSections": [],
+		"sectionOrder": ["education", "experience", "organizations", "certifications", "skills"],
+		"hiddenSections": []
+	}
+}

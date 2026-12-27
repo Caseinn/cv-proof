@@ -1,0 +1,27 @@
+---
+import '@/styles/global.css';
+import SeoHead from '@/components/site/seo-head.astro';
+import type { SeoData } from '@/types/seo';
+
+interface Props {
+	seo: SeoData;
+}
+
+const { seo } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="preload" href="/fonts/tex-gyre-heros-regular.otf" as="font" type="font/otf" crossorigin />
+		<link rel="preload" href="/fonts/tex-gyre-heros-bold.otf" as="font" type="font/otf" crossorigin />
+		<link rel="preload" href="/fonts/tex-gyre-heros-italic.otf" as="font" type="font/otf" crossorigin />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="generator" content={Astro.generator} />
+		<SeoHead seo={seo} />
+	</head>
+	<body>
+		<slot />
+	</body>
+</html>
