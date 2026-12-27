@@ -1,0 +1,125 @@
+---
+import BaseLayout from '@/layouts/base-layout.astro';
+import { AboutFaq } from '@/components/site/about-faq';
+import SocialFooter from '@/components/site/social-footer.astro';
+import { buttonVariants } from '@/components/ui/button';
+import { createAboutSeoData } from '@/lib/site/seo';
+import { siteAuthor, siteHandle } from '@/lib/site/branding';
+import { cn } from '@/lib/utils';
+
+const seo = createAboutSeoData(Astro.site);
+const resumeLinkClass = cn(
+	buttonVariants({
+		variant: 'ghost',
+		size: 'sm',
+		className: 'h-9 px-2 text-[13px] text-muted-foreground hover:text-foreground lg:h-7 lg:px-2',
+	}),
+);
+const editorLinkClass = cn(
+	buttonVariants({
+		size: 'lg',
+		className: 'h-8 px-3 text-[13px] font-semibold max-lg:h-9',
+	}),
+);
+const proseClass =
+	'space-y-4 text-justify hyphens-auto text-sm leading-relaxed text-muted-foreground sm:text-[15px] sm:leading-7 [&_a]:font-medium [&_a]:text-[var(--brand)] [&_a]:underline [&_a]:underline-offset-4';
+const proseBlockClass = `mt-3 ${proseClass}`;
+const sectionTitleClass = 'text-lg font-semibold tracking-[-0.01em] text-foreground sm:text-xl';
+---
+
+<BaseLayout seo={seo}>
+	<main class="min-h-dvh bg-[var(--desk)]">
+		<header class="h-14 border-b border-border bg-[color:color-mix(in_oklch,var(--card)_94%,transparent)]">
+			<div class="mx-auto flex h-full max-w-3xl items-center justify-between gap-3 px-4 sm:px-6">
+				<a
+					href="/"
+					class="flex items-center gap-2.5 rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring"
+					title="Open Published CV"
+				>
+					<img src="/favicon.svg" alt="" class="size-8 shrink-0 sm:size-7" aria-hidden="true" />
+					<span class="text-base font-semibold tracking-[-0.02em] sm:text-[15px]">CV Proof</span>
+					<span class="hidden items-center gap-1.5 font-mono text-[10px] tracking-[0.04em] text-muted-foreground sm:inline-flex">
+						<span class="h-3 w-px bg-border" aria-hidden="true" />
+						ATS CV Editor
+					</span>
+				</a>
+				<nav class="flex items-center gap-1.5 sm:gap-2" aria-label="Primary">
+					<a href="/" class={resumeLinkClass}>
+						Resume
+					</a>
+					<a href="/editor" class={editorLinkClass}>
+						Open Editor
+					</a>
+				</nav>
+			</div>
+		</header>
+
+		<article class="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6 sm:py-12">
+			<div class="rounded-2xl border border-border bg-card p-5 text-card-foreground shadow-sm sm:p-9">
+				<p class="font-mono text-[10px] tracking-[0.06em] text-muted-foreground uppercase">CV Proof</p>
+				<h1 class="mt-2 text-2xl font-semibold tracking-[-0.02em] sm:text-3xl">About</h1>
+				<p class="mt-3 text-justify hyphens-auto text-sm leading-relaxed text-muted-foreground sm:text-[15px] sm:leading-7">
+					CV Proof publishes an ATS-friendly A4 resume and includes a browser editor for building your own.
+					You can edit, preview every page as you go, and save a PDF without creating an account.
+				</p>
+
+				<div class="mt-8 space-y-10">
+					<section>
+						<h2 class={sectionTitleClass}>What You&apos;ll Find Here</h2>
+						<div class={proseBlockClass}>
+							<p>
+								The <a href="/">published resume page</a> shows the owner&apos;s current CV on an A4 page.
+								Text and links stay selectable and clickable. The layout is the same on phones, tablets, and
+								computers, and a floating Make Your Own CV button opens the editor.
+							</p>
+							<p>
+								The <a href="/editor">CV Proof editor</a> is your own workspace, separate from the
+								owner&apos;s published resume. The Content area holds your details and experience. Sections
+								controls what appears and in what order, Design covers fonts, spacing, and colors, and Data
+								holds backups and fresh starters. Changes appear in the live preview right away, and a short
+								tour points out the main tools on your first visit.
+							</p>
+							<p>
+								The project also includes an optional local MCP server for compatible AI agents, published on
+								npm as cv-proof-mcp. No clone is needed: run it directly from npm with npx -y cv-proof-mcp or
+								bunx cv-proof-mcp. An agent can then edit a private draft and generate the same A4 PDF on your
+								machine without publishing it.
+							</p>
+							<p>
+								Your changes save automatically in this browser and stay separate from the published resume.
+								Save PDF opens your browser&apos;s print window; choose Save as PDF to download the same A4
+								layout you see in the preview. On a phone or tablet, use the top bar to switch between Preview
+								and Customize. A desktop or laptop is still better for precise editing.
+							</p>
+						</div>
+					</section>
+
+					<section class="border-t border-border pt-8">
+						<h2 class={sectionTitleClass}>Where the Data Comes From</h2>
+						<div class={proseBlockClass}>
+							<p>
+								The public resume comes from a saved snapshot prepared by the site owner. The editor is
+								separate, so your changes stay in this browser as a private draft and never alter the
+								published page. The site updates only when the owner publishes a new version; if the snapshot
+								is unavailable, the public page shows a built-in fallback resume.
+							</p>
+							<p>
+								CV Proof was created by {siteAuthor} ({siteHandle}) and is open source under the MIT License.
+								Fonts and icons follow their included licenses. Nothing you type or upload leaves your browser
+								unless you export or print it.
+							</p>
+						</div>
+					</section>
+
+					<section class="border-t border-border pt-8">
+						<h2 class={sectionTitleClass}>Frequently Asked Questions</h2>
+						<div class="mt-4">
+							<AboutFaq client:load />
+						</div>
+					</section>
+				</div>
+			</div>
+			<SocialFooter />
+		</article>
+	</main>
+</BaseLayout>

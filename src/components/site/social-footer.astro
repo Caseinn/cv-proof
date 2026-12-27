@@ -1,0 +1,50 @@
+---
+import { GithubLogoIcon, InstagramLogoIcon, LinkedinLogoIcon } from '@phosphor-icons/react';
+import {
+	siteAuthorUrl,
+	siteHandle,
+	siteInstagramHandle,
+	siteInstagramUrl,
+	siteLinkedinHandle,
+	siteLinkedinUrl,
+} from '@/lib/site/branding';
+
+const linkClass =
+	'inline-flex items-center gap-1.5 rounded-md px-1.5 py-1 text-muted-foreground transition-colors outline-none hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring';
+const githubAriaLabel = `GitHub: ${siteHandle}`;
+const instagramAriaLabel = `Instagram: ${siteInstagramHandle}`;
+const linkedinAriaLabel = `LinkedIn: ${siteLinkedinHandle}`;
+---
+
+<footer class="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 font-mono text-[10px] tracking-[0.04em] text-muted-foreground">
+	<a
+		href={siteAuthorUrl}
+		class={linkClass}
+		target="_blank"
+		rel="noopener noreferrer"
+		aria-label={githubAriaLabel}
+	>
+		<GithubLogoIcon size={14} aria-hidden="true" />
+		<span>GitHub {siteHandle}</span>
+	</a>
+	<a
+		href={siteInstagramUrl}
+		class={linkClass}
+		target="_blank"
+		rel="noopener noreferrer"
+		aria-label={instagramAriaLabel}
+	>
+		<InstagramLogoIcon size={14} aria-hidden="true" />
+		<span>Instagram {siteInstagramHandle}</span>
+	</a>
+	<a
+		href={siteLinkedinUrl}
+		class={linkClass}
+		target="_blank"
+		rel="noopener noreferrer"
+		aria-label={linkedinAriaLabel}
+	>
+		<LinkedinLogoIcon size={14} aria-hidden="true" />
+		<span>LinkedIn {siteLinkedinHandle}</span>
+	</a>
+</footer>
