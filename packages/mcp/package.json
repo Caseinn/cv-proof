@@ -1,0 +1,41 @@
+{
+	"name": "cv-proof-mcp",
+	"version": "0.1.0",
+	"description": "Local MCP server for editing a CV Proof draft and generating an A4 PDF.",
+	"license": "MIT",
+	"author": "Dito Rifki Irawan (Caseinn)",
+	"homepage": "https://cv.ditorifki.my.id",
+	"keywords": [
+		"mcp",
+		"model-context-protocol",
+		"cv",
+		"resume",
+		"pdf",
+		"cv-proof"
+	],
+	"type": "module",
+	"bin": {
+		"cv-proof-mcp": "dist/index.js"
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsc -p tsconfig.json",
+		"typecheck": "tsc -p tsconfig.json --noEmit",
+		"start": "node dist/index.js",
+		"prepublishOnly": "npm run build"
+	},
+	"engines": {
+		"node": ">=20"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/server": "^2.6.0",
+		"playwright-core": "^1.66.1",
+		"zod": "^4.6.7"
+	},
+	"devDependencies": {
+		"@types/node": "^26.6.12",
+		"typescript": "^7.1.2"
+	}
+}
