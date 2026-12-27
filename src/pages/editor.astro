@@ -1,0 +1,11 @@
+---
+import BaseLayout from '@/layouts/base-layout.astro';
+import { CvApp } from '@/components/cv/editor/app';
+import { createEditorSeoData } from '@/lib/site/seo';
+
+const seo = createEditorSeoData(Astro.site, Astro.url.pathname);
+---
+
+<BaseLayout seo={seo}>
+	<CvApp client:load />
+</BaseLayout>
