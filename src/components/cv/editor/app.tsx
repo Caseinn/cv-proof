@@ -12,6 +12,7 @@ import { useCvDocument } from '@/hooks/cv/use-document';
 import { useEditorExperience } from '@/hooks/cv/use-editor-experience';
 import { useEditorSplit } from '@/hooks/cv/use-editor-split';
 import { MAX_EDITOR_SPLIT_PERCENT, MIN_EDITOR_SPLIT_PERCENT } from '@/lib/cv/editor-layout';
+import { editorTitle } from '@/lib/site/branding';
 import { cn } from '@/lib/utils';
 
 /**
@@ -41,6 +42,7 @@ export function CvApp(): ReactElement {
 	return (
 		<TooltipProvider>
 			<div className="flex h-dvh flex-col overflow-hidden bg-background print:block print:h-auto! print:min-h-0! print:overflow-visible! print:bg-white!">
+				<h1 className="sr-only">{editorTitle}</h1>
 				<CvToolbar
 					hydrated={cv.hydrated}
 					storageError={cv.storageError}

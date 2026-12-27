@@ -221,7 +221,7 @@ function CvHeaderView({ data, config }: CvSheetProps): ReactElement {
 				</div>
 			) : null}
 			<div className="min-w-0 flex-1 basis-0">
-				<h1 className="m-0 text-[2.6em] leading-[1.02] font-bold">{name}</h1>
+				<p className="m-0 text-[2.6em] leading-[1.02] font-bold">{name}</p>
 				{contacts.length > 0 ? (
 					<p className="mt-[0.15em] mb-0 text-[0.9em] leading-[1.2]">
 						{contacts.map((contact, index) => (

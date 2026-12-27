@@ -22,8 +22,8 @@ export function CvPublicView(): ReactElement {
 	const fit = useSheetFit(getPreviewNaturalWidthPx());
 	const isEmpty = status === 'ready' && isCvDocumentEmpty(data, config);
 	const name = data.header.name.trim() || 'Resume';
-	const title =
-		status === 'loading' ? 'Loading CV — Resume' : isEmpty ? 'No Published CV — Resume' : `${name} — Resume`;
+	const heading = `${name} — Resume`;
+	const title = status === 'loading' ? 'Loading CV — Resume' : isEmpty ? 'No Published CV — Resume' : heading;
 	const resumeView = isWide ? (
 		<CvSheet data={data} config={config} surface="public" />
 	) : (
@@ -38,6 +38,7 @@ export function CvPublicView(): ReactElement {
 
 	return (
 		<main className="flex min-h-dvh items-start justify-center bg-[var(--desk)] p-4 min-[900px]:px-8 min-[900px]:pt-11 min-[900px]:pb-16 print:block! print:min-h-0! print:bg-white! print:p-0!">
+			<h1 className="sr-only">{heading}</h1>
 			{status === 'loading' ? (
 				<CvStateCard
 					kind="loading"
